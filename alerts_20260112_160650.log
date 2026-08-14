@@ -1,0 +1,8 @@
+2026-01-12 16:06:50,054 - INFO - Log file: alerts_20260112_160650.log
+2026-01-12 16:06:50,054 - INFO - Starting alerts polling service
+2026-01-12 16:06:50,054 - INFO - Fetching alerts from 2026-01-12 14:00:00 to 2026-01-12 14:36:42
+2026-01-12 16:06:50,274 - INFO - Alerts response received: {'data': [{'vehicle_id': 451820427, 'registration': 'B9831KXX', 'name': 'Enter/exit geofences', 'trigger_description': 'ZONE_ARRIVE_DEPART', 'notification_contact': None, 'contact_description': 'RSS', 'notification_id': 'b057c5c8-e16d-11f0-a9e8-506b8ddafbe3', 'notification_msg': 'B9831KXX has entered PORT CIPAYUNG at 2026-01-12 15:36:42', 'status': 'Processed', 'event_ts': '2026-01-12 14:36:42+07', 'geofence_id': 'ee90e3f2-d744-11f0-ad4a-506b8ddafbe3', 'latitude': '-6.308902', 'longitude': '106.914795', 'odometer': 11191400, 'speed': 8, 'create_ts': '2026-01-12 14:37:19+07'}], 'meta': {'from': 1, 'to': 1, 'current_page': 1, 'per_page': 1000, 'last_page': 1, 'total': 1}}
+2026-01-12 16:06:50,275 - INFO - Processing 1 alert(s)
+2026-01-12 16:06:50,275 - INFO - Formatted alert data: {'registration': 'B9831KXX', 'notification_msg': 'B9831KXX has entered PORT CIPAYUNG at 2026-01-12 15:36:42', 'geofence_id': 'ee90e3f2-d744-11f0-ad4a-506b8ddafbe3', 'event_ts': '2026-01-12 14:36:42+07', 'create_ts': '2026-01-12 14:37:19+07'}
+2026-01-12 16:06:50,511 - INFO - Send result: Berhasil 2026-01-01 00:00:00 SL-0062512270037 -(SL-0062512270037)
+2026-01-12 16:06:50,511 - INFO - Waiting 5 seconds before next poll...
